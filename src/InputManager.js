@@ -84,9 +84,12 @@ export class InputManager {
     this._input.jumpPressed = jumpDown && !this._prevDown.jump;
     this._input.attackPressed = attackDown && !this._prevDown.attack;
     this._input.restartPressed = restartDown && !this._prevDown.restart;
-    this._input.debugTogglePressed = debugToggleDown && !this._prevDown.debugToggle;
-    this._input.gravityTogglePressed = gravityToggleDown && !this._prevDown.gravityToggle;
-    this._input.invincibleTogglePressed = invincibleToggleDown && !this._prevDown.invincibleToggle;
+    this._input.debugTogglePressed =
+      debugToggleDown && !this._prevDown.debugToggle;
+    this._input.gravityTogglePressed =
+      gravityToggleDown && !this._prevDown.gravityToggle;
+    this._input.invincibleTogglePressed =
+      invincibleToggleDown && !this._prevDown.invincibleToggle;
 
     // -----------------------
     // Store prev DOWN states

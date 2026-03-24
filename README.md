@@ -1,6 +1,6 @@
 ## Project Title
 
-GBDA302 Week 6 Example 5: Adding audio or simple physics
+GBDA302 Week 9: Adding a debug screen
 
 ---
 
@@ -13,7 +13,7 @@ Yukie Fan (Edited for side quest)
 
 ## Description
 
-Based on example 5, added to the code to complete side quest task.
+Based on side quest 6, added to the code to complete side quest task.
 
 ---
 
@@ -21,7 +21,7 @@ Based on example 5, added to the code to complete side quest task.
 
 Learning Goals:
 
-Add a sound or simple physics to the given example sketch.
+Add a debug screen.
 
 ---
 
